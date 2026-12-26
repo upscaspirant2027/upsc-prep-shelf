@@ -12,6 +12,7 @@ Each kit is a deliberately short, high-yield starter (4-7 pages): a syllabus map
 | [`economy/`](economy/) | Economy Core Starter | CSE Prelims 2027 |
 | [`geography-mapping/`](geography-mapping/) | Geography Mapping Core Starter | CSE Prelims 2027 |
 | [`csat-comprehension/`](csat-comprehension/) | CSAT Comprehension Core Starter | CSE Prelims 2027 (Paper II) |
+| [`environment-ecology/`](environment-ecology/) | Environment & Ecology Core Starter | CSE Prelims 2027 |
 | [`history-optional/`](history-optional/) | History Optional Core Starter | CSE Mains 2027 (optional subject) |
 
 ## How the kits are meant to be used
